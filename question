@@ -1,0 +1,4 @@
+create a like button using a white heart emoji when the button is clicked .the heart should toggle to red heart and vice versa.
+2. fetch data from api https://jsonplaceholder.typicode.com/users
+displat the  following details for each user:
+username , email
